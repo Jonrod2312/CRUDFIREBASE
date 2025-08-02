@@ -19,7 +19,6 @@ public class Personas {
     }
 
     public String getId() { return id; }
-    public String getNombres() { return nombres; }
     public String getApellidos() { return apellidos; }
     public String getCorreo() { return correo; }
     public String getFechanac() { return fechanac; }
